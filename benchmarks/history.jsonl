@@ -1,3 +1,4 @@
 {"ts": "2026-11-08T23:15:12+00:00", "sha": "5df993c", "file_size_mb": 64, "peak_rss_mb": 29.6875, "big_file_mbps": 574.3533203125, "json_rps": 22049, "ok": true}
 {"ts": "2026-11-15T23:37:56+00:00", "sha": "45a656b", "file_size_mb": 64, "peak_rss_mb": 30.58984375, "big_file_mbps": 575.7189453125, "json_rps": 22151, "ok": true}
 {"ts": "2026-11-23T00:31:27+00:00", "sha": "7c3a4ca", "file_size_mb": 64, "peak_rss_mb": 36.73046875, "big_file_mbps": 626.68662109375, "json_rps": 35417, "ok": true}
+{"ts": "2026-11-30T01:41:35+00:00", "sha": "11a1510", "file_size_mb": 64, "peak_rss_mb": 63.09375, "big_file_mbps": 432.26357421875, "json_rps": 64825, "ok": true}
